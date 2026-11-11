@@ -1,0 +1,7 @@
+- id: tabula-guard
+  name: tabula-guard
+  description: Audit tabular CSV and TSV files for unmasked PII, schema drift, and null pollution.
+  entry: tabula-guard
+  language: python
+  types: [text]
+  files: \.(csv|tsv)$
