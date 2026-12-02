@@ -58,8 +58,8 @@ pre-commit run tabula-guard --all-files
 ## Standalone CLI Usage
 
 ```bash
-# Install via pip
-pip install tabula-guard
+# Install from GitHub
+pip install git+https://github.com/jgmchavez-22/tabula-guard.git
 
 # Audit single or multiple CSV files
 tabula-guard data/users.csv data/transactions.csv
@@ -72,6 +72,12 @@ tabula-guard data/leads.csv --max-null-rate 0.25
 ```
 
 ---
+
+## Architecture, Stack & Test Coverage
+
+- **Language & Packaging:** Python (3.10–3.13), Hatchling (zero runtime dependencies)
+- **Validation Engines:** RFC-compliant email regex, Luhn checksum validator for credit cards, SSN/TIN & phone regex, JSON schema drift contract checks, configurable null-rate thresholds
+- **Quality & CI:** 15 automated unit and integration tests (~90% coverage), GitHub Actions matrix CI (Python 3.10–3.13), `ruff`, and `mypy`
 
 ## Development & Testing
 
